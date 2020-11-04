@@ -8,4 +8,4 @@
 ### Descripción de los ficheros
 
 * *"codigo_final.ipynb"*: Contiene el script del *crawler* en código Python
-* *"Práctica 1 - Web Scraping.pdf.pdf"*: Contiene la respuestas a las preguntas planteadas en el enunciado de la práctica
+* *"Práctica 1 - Web Scraping.pdf"*: Contiene la respuestas a las preguntas planteadas en el enunciado de la práctica
